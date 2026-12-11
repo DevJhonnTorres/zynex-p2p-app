@@ -8,10 +8,10 @@ export function Hero() {
       <div className="bg-grid absolute inset-0" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-[1200px] items-center gap-10 px-5 py-16 md:grid-cols-[1.4fr_1fr] md:px-12 md:py-24">
         <div>
-          <div className="load-in mb-6 text-[12px] uppercase tracking-[0.25em] text-[var(--label)]">
+          <div className="load-in cyber-caret mb-6 text-[12px] uppercase tracking-[0.25em] text-[var(--label)]">
             Mercado P2P · USDT con pesos colombianos
           </div>
-          <h1 className="load-in" style={{ '--d': '80ms' } as React.CSSProperties}>
+          <h1 className="load-in glitch" style={{ '--d': '80ms' } as React.CSSProperties}>
             Compra y vende cripto, <em>con escrow en contrato.</em>
           </h1>
           <p
@@ -33,7 +33,7 @@ export function Hero() {
             <Badge tone="live">Beta en Base Sepolia (red de pruebas) · comisión 1%</Badge>
           </div>
         </div>
-        <div className="load-in flex justify-center md:justify-end" style={{ '--d': '200ms' } as React.CSSProperties}>
+        <div className="load-in cyber-float flex justify-center md:justify-end" style={{ '--d': '200ms' } as React.CSSProperties}>
           <Illustration
             name="hero-crypto"
             alt="Moneda junto a un gráfico de velas con una flecha ascendente"

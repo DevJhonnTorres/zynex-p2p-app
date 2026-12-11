@@ -37,7 +37,7 @@ export function Button({
       : size === 'lg'
         ? 'text-[16px] font-medium px-8 py-4'
         : 'text-[15px] font-medium px-6 py-3'
-  const cls = `inline-flex items-center justify-center gap-2 rounded-none no-underline transition-colors duration-200 cursor-pointer disabled:opacity-50 disabled:pointer-events-none ${sizing} ${VARIANTS[variant]} ${className}`
+  const cls = `cyber-btn inline-flex items-center justify-center gap-2 rounded-none no-underline transition-[color,background,border-color,box-shadow,transform] duration-200 cursor-pointer disabled:opacity-50 disabled:pointer-events-none ${sizing} ${VARIANTS[variant]} ${className}`
 
   if (href) {
     return (
